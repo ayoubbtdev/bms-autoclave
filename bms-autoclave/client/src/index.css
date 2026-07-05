@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-medical-600 text-white rounded-lg font-medium 
+           hover:bg-medical-700 transition-all duration-200 
+           focus:outline-none focus:ring-2 focus:ring-medical-500 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-medical-700 border border-medical-200 rounded-lg font-medium
+           hover:bg-medical-50 transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-medical-500 focus:ring-offset-2;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+  }
+
+  .card-hover {
+    @apply hover:shadow-md transition-shadow duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 border border-slate-300 rounded-lg 
+           focus:outline-none focus:ring-2 focus:ring-medical-500 focus:border-transparent
+           placeholder-slate-400;
+  }
+
+  .status-badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .panel {
+    @apply bg-white rounded-xl shadow-sm border border-slate-200;
+  }
+
+  .component-node {
+    @apply cursor-pointer transition-all duration-200;
+  }
+
+  .component-node:hover {
+    @apply filter brightness-110;
+  }
+
+  .component-node.active {
+    @apply ring-2 ring-medical-500 ring-offset-2;
+  }
+
+  .component-node.faulty {
+    @apply stroke-alert-red stroke-3;
+  }
+
+  .measurement-value {
+    @apply font-mono text-lg font-semibold;
+  }
+
+  .phase-indicator {
+    @apply flex items-center gap-2 px-4 py-2 rounded-lg;
+  }
+
+  .phase-active {
+    @apply bg-medical-100 text-medical-700 border border-medical-300;
+  }
+
+  .phase-inactive {
+    @apply bg-slate-100 text-slate-500 border border-slate-200;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-medical-600 to-medical-800;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
+
+/* Scrollbar personnalisée */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
