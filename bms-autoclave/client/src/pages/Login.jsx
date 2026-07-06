@@ -101,7 +101,7 @@ export default function Login() {
 
         <div className="mt-4 p-3 bg-slate-50 rounded-lg text-xs text-slate-500 text-center">
           <p className="font-medium text-slate-600 mb-1">Compte de demonstration admin :</p>
-          <p>Développé par YUUBY</p>
+          <p>Développé par AYUUBY</p>
         </div>
       </div>
     </div>
